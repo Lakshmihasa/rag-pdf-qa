@@ -1,0 +1,32 @@
+# ---- Python / Build ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ---- Virtual Environments ----
+.venv/
+venv/
+env/
+
+# ---- OS / IDE ----
+.DS_Store
+.vscode/
+.idea/
+
+# ---- Streamlit / Caches ----
+.streamlit/
+.cache/
+
+# ---- Vector DB / Artifacts / Logs ----
+db/
+*.log
+
+# ---- Data & Large Assets (KEEP REPO LIGHT) ----
+data/
+*.pdf
+*.pt
+*.bin
+*.ckpt
+*.onnx
+*.zip
